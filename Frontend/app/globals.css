@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #F1F5F9;
+  --canvas-subtle: #E8EEF5;
+  --surface: #FFFFFF;
+  --surface-tint: #F8FAFC;
+  --border: #CBD5E1;
+  --border-subtle: #E2E8F0;
+  --ink: #0F172A;
+  --ink-secondary: #1E293B;
+  --ink-label: #334155;
+
+  /* Vibrant, professional non-dark semantic palette */
+  --emerald: #059669;
+  --emerald-bright: #10B981;
+  --emerald-bg: #ECFDF5;
+  --emerald-border: #A7F3D0;
+  --emerald-ink: #065F46;
+
+  --azure: #0284C7;
+  --azure-bright: #0EA5E9;
+  --azure-bg: #F0F9FF;
+  --azure-border: #BAE6FD;
+  --azure-ink: #075985;
+
+  --indigo: #4F46E5;
+  --indigo-bright: #6366F1;
+  --indigo-bg: #EEF2FF;
+  --indigo-border: #C7D2FE;
+  --indigo-ink: #3730A3;
+
+  --amber: #D97706;
+  --amber-bright: #F59E0B;
+  --amber-bg: #FFFBEB;
+  --amber-border: #FDE68A;
+  --amber-ink: #92400E;
+
+  --rose: #E11D48;
+  --rose-bright: #F43F5E;
+  --rose-bg: #FFF1F2;
+  --rose-border: #FECDD3;
+  --rose-ink: #9F1239;
+
+  --teal: #0D9488;
+  --teal-bg: #F0FDFA;
+  --teal-border: #99F6E4;
+  --teal-ink: #115E59;
+
+  --radius-card: 3px;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-ink: var(--ink);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-emerald: var(--emerald);
+  --color-azure: var(--azure);
+  --color-indigo: var(--indigo);
+  --color-amber: var(--amber);
+  --color-rose: var(--rose);
+  --color-teal: var(--teal);
+
+  --font-sans: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--azure);
+  color: #FFFFFF;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.panel-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.panel-card-interactive:hover {
+  border-color: #94A3B8;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
+}
+
+.data-header-cell {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #1E3A5F;
+  background-color: #EBF2F7;
+  border-bottom: 1px solid var(--border);
+}
+
+.data-row {
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.data-row:hover {
+  background-color: #F0F9FF;
+}
+
+.data-row-selected {
+  background-color: #ECFDF5;
+  box-shadow: inset 3px 0 0 0 var(--emerald);
+}
+
+.data-row-selected:hover {
+  background-color: #D1FAE5;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--azure);
+  outline-offset: 2px;
+}
+
+/* Crisp, purposeful motion */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalBackdropIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalPanelIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fadeSlideUp 320ms cubic-bezier(0.16, 1, 0.3, 1) 60ms both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fadeSlideUp 360ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
+}
+
+.animate-modal-backdrop {
+  animation: modalBackdropIn 180ms ease-out both;
+}
+
+.animate-modal-panel {
+  animation: modalPanelIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-delay-1,
+  .animate-fade-up-delay-2,
+  .animate-modal-backdrop,
+  .animate-modal-panel {
+    animation: none;
+  }
+}
