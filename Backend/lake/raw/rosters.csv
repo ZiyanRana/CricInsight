@@ -1,0 +1,24 @@
+player_id,effective_from,full_name,dob,batting_hand,bowling_style,role_tag,team_name
+syn-n01,2024-01-01,N Player01,,right,,batter,Northland
+syn-n02,2024-01-01,N Player02,,left,,batter,Northland
+syn-n03,2024-01-01,N Player03,,right,,batter,Northland
+syn-n04,2024-01-01,N Player04,,right,,batter,Northland
+syn-n05,2024-01-01,N Player05,,right,,wicketkeeper,Northland
+syn-n06,2024-01-01,N Player06,,left,right-arm fast,all-rounder,Northland
+syn-n07,2024-01-01,N Player07,,right,right-arm off break,all-rounder,Northland
+syn-n08,2024-01-01,N Player08,,right,right-arm fast,bowler,Northland
+syn-n09,2024-01-01,N Player09,,right,right-arm fast,bowler,Northland
+syn-n10,2024-01-01,N Player10,,left,slow left-arm orthodox,bowler,Northland
+syn-n11,2024-01-01,N Player11,,right,left-arm fast,bowler,Northland
+syn-s01,2024-01-01,S Player01,,right,,batter,Southland
+syn-s02,2024-01-01,S Player02,,left,,batter,Southland
+syn-s03,2024-01-01,S Player03,,right,,batter,Southland
+syn-s04,2024-01-01,S Player04,,right,,batter,Southland
+syn-s05,2024-01-01,S Player05,,right,,wicketkeeper,Southland
+syn-s06,2024-01-01,S Player06,,left,right-arm fast,all-rounder,Southland
+syn-s07,2024-01-01,S Player07,,right,right-arm off break,all-rounder,Southland
+syn-s08,2024-01-01,S Player08,,right,right-arm fast,bowler,Southland
+syn-s09,2024-01-01,S Player09,,right,right-arm fast,bowler,Southland
+syn-s10,2024-01-01,S Player10,,left,slow left-arm orthodox,bowler,Southland
+syn-s11,2024-01-01,S Player11,,right,left-arm fast,bowler,Southland
+syn-n06,2026-01-01,N Player06,,left,right-arm fast,batter,Northland
