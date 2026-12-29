@@ -1,123 +1,95 @@
-# CricInsight (`cricinsight-dwbi`)
+# CricInsight
 
-**CricInsight** is an end-to-end Data Warehousing and Business Intelligence (DWBI) backend for cricket analytics and Playing XI decision support. It ingests ball-by-ball Cricsheet match JSON files and historical Open-Meteo weather telemetry, models them through a five-schema PostgreSQL warehouse (Data Vault 2.0 + Kimball Star Schema with SCD Type 2), and exposes analytical and audit endpoints via FastAPI.
-
----
-
-## Architecture Overview
-
-The PostgreSQL 16 warehouse is strictly partitioned into five schemas representing each DWBI layer:
-
-| Schema    | Layer               | Purpose                                                                                                                            |
-| :-------- | :------------------ | :--------------------------------------------------------------------------------------------------------------------------------- |
-| `raw`     | Data Lake Intake    | Immutable, deduplicated raw JSON payloads from Cricsheet and Open-Meteo.                                                           |
-| `staging` | Cleansing & Prep    | Normalized, typed match, delivery, and weather records ready for Vault loading.                                                    |
-| `vault`   | Data Vault 2.0      | Audit-ready Hubs, Links, and Satellites using deterministic SHA-256 hash keys and `hash_diff` change detection.                    |
-| `mart`    | Kimball Star Schema | Conformed dimensions (`dim_player` with **SCD Type 2**, `dim_venue`, `dim_date`, `dim_weather`) and `fact_player_innings`.         |
-| `audit`   | Governance & DQ     | ETL run logs (`etl_runs`), malformed record quarantine (`quarantine_records`), and automated reconciliation checks (`dq_results`). |
+**CricInsight** is a full-stack cricket analytics, Playing XI decision-support, and Data Warehousing / Business Intelligence (DWBI) platform. It pairs a **Next.js** analytical dashboard with a **FastAPI** service backed by a five-schema **PostgreSQL 16** warehouse (Data Vault 2.0 + Kimball Star Schema with SCD Type 2) and local DuckDB/Parquet lakehouse support.
 
 ---
 
-## Tech Stack
+## Architecture
 
-- **Database:** PostgreSQL 16 (via Docker Compose)
-- **Lakehouse / Analytical Storage:** DuckDB & Parquet (local raw/cache support)
-- **ETL & SCD Type 2:** Python 3.11+
-- **API:** FastAPI + Pydantic + Uvicorn
-- **Testing:** pytest
+| Layer | Directory | Stack | Responsibility |
+| :--- | :--- | :--- | :--- |
+| **Frontend** | `Frontend/` | Next.js (App Router), TypeScript, Recharts | Interactive dashboards for role-fit rankings, player splits, venue insights, Playing XI evaluation, and DWBI lineage/audit views. |
+| **Backend API** | `Backend/api/` | FastAPI, Pydantic, Uvicorn | REST API exposing analytics, XI evaluation, and DWBI governance endpoints under `/api/v1`. |
+| **ETL & Lakehouse** | `Backend/etl/` | Python 3.11+, DuckDB, Parquet | Ingests Cricsheet ball-by-ball JSON and Open-Meteo weather telemetry into `raw`, `staging`, `vault`, and `mart` layers with automated DQ checks. |
+| **Warehouse** | `Backend/warehouse/` | PostgreSQL 16 (Docker) | Five-schema warehouse: `raw`, `staging`, `vault`, `mart`, and `audit`. |
 
 ---
 
-## Repository Structure
+## Repository Layout
 
 ```text
-cricinsight-dwbi/
-├── docker-compose.yml            # PostgreSQL 16 local service
-├── requirements.txt              # Core ETL dependencies
-├── warehouse/
-│   └── sql/                      # Schema DDLs (001_schemas → 005_audit)
-├── etl/
-│   ├── pipeline.py               # Cricsheet + Open-Meteo → raw, staging, vault
-│   ├── scd2_runner.py            # SCD Type 2 upsert runner for dim_player
-│   ├── mart_loader.py            # Vault/staging → Kimball mart projection
-│   ├── seed_rosters.py           # Demo roster seed + SCD2 role-change example
-│   └── sql/                      # scd2_dim_player.sql & project_mart.sql
-├── api/
-│   ├── main.py                   # FastAPI application entrypoint
-│   ├── db.py                     # PostgreSQL connection helper
-│   ├── schemas.py                # Analytics & XI evaluation Pydantic models
-│   ├── schemas_dwbi.py           # DWBI audit & lineage Pydantic models
-│   └── routers/                  # analytics.py & dwbi.py
-├── lake/
-│   ├── raw/                      # Sample Cricsheet JSON & venue_coordinates.csv
-│   └── cache/open_meteo/         # Local weather API response cache (gitignored)
-└── tests/
-    └── test_dwbi_pipeline.py     # Unit and integration tests
+CricInsight/
+├── Backend/
+│   ├── api/                 # FastAPI app, routers, schemas, security, services
+│   ├── docs/                # Kimball bus matrix documentation
+│   ├── etl/                 # Pipeline, parsers, weather client, DQ, SCD2, mart loader
+│   ├── lake/                # Raw Cricsheet JSON, seed CSVs, Open-Meteo cache
+│   ├── lakehouse/           # Local DuckDB / Parquet analytical storage
+│   ├── tests/               # Pipeline unit & integration tests
+│   ├── warehouse/sql/       # DDL scripts (001_schemas → 005_audit)
+│   ├── Dockerfile
+│   ├── docker-compose.yml
+│   ├── Makefile
+│   └── .env.example
+└── Frontend/
+    ├── app/                 # App Router pages (/, /dwbi, /venues, /xi-builder)
+    ├── components/          # Charts, SCD2 timeline, splits panel, layout UI
+    ├── lib/                 # API client and formatting helpers
+    ├── public/
+    ├── package.json
+    └── .env.example
 ```
 
 ---
 
-## Quickstart (Local Backend)
+## Quickstart
 
-### 1. Start PostgreSQL
+### 1. Start the Backend & Warehouse
 
 ```bash
+cd Backend
+cp .env.example .env
 docker compose up -d postgres
-```
 
-### 2. Set Up Python Environment
-
-```bash
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt -r api/requirements.txt -r tests/requirements.txt
+
 export DATABASE_URL="postgresql://cric_admin:cric_secret_dev@localhost:5432/cricinsight"
-```
 
-### 3. Seed Rosters & Run the ETL Pipeline
-
-```bash
-# Seed players and trigger a sample SCD Type 2 role change (Shaheen Afridi)
+# Seed rosters and trigger a sample SCD Type 2 role change
 python -m etl.seed_rosters
 
-# Ingest sample Cricsheet JSON + historical weather into staging and Vault
-# (add --no-weather to skip live Open-Meteo API calls)
+# Ingest sample Cricsheet JSON + Open-Meteo weather telemetry
+# (append --no-weather to skip live weather API requests)
 python -m etl.pipeline \
   --dsn "$DATABASE_URL" \
   --cricsheet-dir lake/raw/cricsheet \
   --venues-csv lake/raw/venue_coordinates.csv
 
-# Project the staged batch into Kimball marts (use the run_id printed above)
+# Project batch into Kimball marts using the run_id printed above
 python -m etl.mart_loader --dsn "$DATABASE_URL" --batch-run-id "<RUN_ID>"
-```
 
-### 4. Run Tests
-
-```bash
-TEST_DATABASE_URL="$DATABASE_URL" pytest tests/test_dwbi_pipeline.py
-```
-
-### 5. Launch FastAPI
-
-```bash
+# Start FastAPI
 uvicorn api.main:app --reload --port 8000
 ```
 
-Interactive OpenAPI documentation is available at `http://localhost:8000/docs`.
+OpenAPI docs are served at `http://localhost:8000/docs`.
+
+### 2. Start the Frontend
+
+```bash
+cd Frontend
+cp .env.example .env.local
+npm install
+npm run dev
+```
+
+The application is served at `http://localhost:3000`.
 
 ---
 
-## Key Backend Endpoints
+## Documentation
 
-### Analytics & Decision Support
-
-- `POST /api/v1/rankings/role-fit` — Weighted player role-fit rankings with score breakdowns.
-- `GET /api/v1/players/{player_sk}/splits` — Situational player splits by format, chase context, weather, and pitch.
-- `POST /api/v1/xi/evaluate` — Evaluates a Playing XI for role balance, bowling depth, and swap suggestions.
-
-### DWBI Governance & Audit
-
-- `GET /api/v1/dwbi/bus-matrix` — Kimball Bus matrix and Data Vault lineage metadata.
-- `GET /api/v1/dwbi/scd2/players/{player_natural_id}/history` — Full SCD Type 2 version timeline.
-- `GET /api/v1/dwbi/runs` & `GET /api/v1/dwbi/runs/{run_id}` — ETL batch logs and quarantine samples.
-- `GET /api/v1/dwbi/dq-checks` — Automated data quality and run-reconciliation check results.
+- [`Backend/README.md`](Backend/README.md) — Warehouse schemas, ETL modules, lakehouse structure, API endpoints, and testing.
+- [`Frontend/README.md`](Frontend/README.md) — App Router pages, UI components, environment configuration, and build scripts.
