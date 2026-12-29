@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.pytest_cache/
+lakehouse/
+web/node_modules/
+web/.next/
+web/.env.local

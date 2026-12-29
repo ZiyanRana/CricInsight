@@ -1,0 +1,27 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: cricinsight
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cricinsight}
+      POSTGRES_DB: cricinsight
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cricinsight"]
+      interval: 3s
+      retries: 20
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://cricinsight:${POSTGRES_PASSWORD:-cricinsight}@postgres:5432/cricinsight
+      ADMIN_API_KEY: ${ADMIN_API_KEY:-dev-admin}
+      ANALYST_API_KEY: ${ANALYST_API_KEY:-dev-analyst}
+      VIEWER_API_KEY: ${VIEWER_API_KEY:-dev-viewer}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["./lake:/app/lake", "./lakehouse:/app/lakehouse"]
+    depends_on:
+      postgres: {condition: service_healthy}
+volumes:
+  pgdata:
