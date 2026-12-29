@@ -1,7 +1,42 @@
-.env
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & Linting
 .pytest_cache/
-lakehouse/
-web/node_modules/
-web/.next/
-web/.env.local
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Data Lakehouse & Local Caches
+lake/cache/
+lakehouse/*.duckdb
+lakehouse/*.duckdb.wal
+lakehouse/*.parquet
+*.db
+*.sqlite3
+
+# Docker / Local Overrides
+docker-compose.override.yml
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

@@ -1,38 +1,36 @@
-# dependencies
-/node_modules
+# Dependencies
+node_modules/
 /.pnp
 .pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
 
-# testing
-/coverage
+# Next.js Build & Cache
+.next/
+out/
+build/
 
-# next.js
-/.next/
-/out/
+# TypeScript & Linting
+*.tsbuildinfo
+.eslintcache
 
-# production
-/build
+# Environment & Secrets
+.env
+.env.local
+.env*.local
+!.env.example
 
-# misc
-.DS_Store
-*.pem
-
-# debug
+# Logs & Debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
+pnpm-debug.log*
+*.log
 
-.env*
+# Testing / Coverage
+coverage/
 
-# vercel
-.vercel
+# Vercel / Deployment
+.vercel/
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# OS & Editors
+.DS_Store
+Thumbs.db
