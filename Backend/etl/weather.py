@@ -28,4 +28,4 @@ def fetch(lat: float, lon: float, day: str, offline: bool) -> dict | None:
             return data
         except (OSError, ValueError):
             time.sleep(2 ** attempt)
-    return None  # a weather miss never fails the batch
+    return None
