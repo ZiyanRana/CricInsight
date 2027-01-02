@@ -40,3 +40,10 @@ docker-compose.override.yml
 *.log
 .DS_Store
 Thumbs.db
+
+# Raw cricket match datasets
+lake/raw/cricsheet/*.json
+
+# Generated lakehouse data
+lakehouse/*
+!lakehouse/.gitkeep
