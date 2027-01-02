@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "data_version": "1.1.0",
+    "created": "2027-01-02",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Lahore",
+    "dates": ["2026-12-20"],
+    "event": {
+      "name": "CricInsight Sample T20"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {},
+    "outcome": {
+      "winner": "Pakistan XI",
+      "by": {
+        "runs": 12
+      }
+    },
+    "overs": 20,
+    "player_of_match": ["Babar Azam"],
+    "players": {
+      "Pakistan XI": [
+        "Babar Azam",
+        "Mohammad Rizwan",
+        "Fakhar Zaman",
+        "Shan Masood",
+        "Iftikhar Ahmed",
+        "Shadab Khan",
+        "Mohammad Nawaz",
+        "Mohammad Wasim",
+        "Haris Rauf",
+        "Naseem Shah",
+        "Shaheen Shah Afridi"
+      ],
+      "Pakistan XI B": [
+        "Asif Ali",
+        "Haider Ali",
+        "Khushdil Shah",
+        "Mohammad Hasnain",
+        "Usman Qadir",
+        "Shadab Khan",
+        "Mohammad Nawaz",
+        "Mohammad Wasim",
+        "Naseem Shah",
+        "Haris Rauf",
+        "Shaheen Shah Afridi"
+      ]
+    },
+    "registry": {},
+    "season": "2026",
+    "team_type": "club",
+    "teams": ["Pakistan XI", "Pakistan XI B"],
+    "toss": {
+      "decision": "bat",
+      "winner": "Pakistan XI"
+    },
+    "venue": "CricInsight Cricket Ground"
+  },
+  "innings": [
+    {
+      "team": "Pakistan XI",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "batter": "Babar Azam",
+              "bowler": "Haris Rauf",
+              "non_striker": "Mohammad Rizwan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Babar Azam",
+              "bowler": "Haris Rauf",
+              "non_striker": "Mohammad Rizwan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Mohammad Rizwan",
+              "bowler": "Haris Rauf",
+              "non_striker": "Babar Azam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Mohammad Rizwan",
+              "bowler": "Haris Rauf",
+              "non_striker": "Babar Azam",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "batter": "Mohammad Rizwan",
+              "bowler": "Haris Rauf",
+              "non_striker": "Babar Azam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Babar Azam",
+              "bowler": "Haris Rauf",
+              "non_striker": "Mohammad Rizwan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "batter": "Mohammad Rizwan",
+              "bowler": "Naseem Shah",
+              "non_striker": "Babar Azam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Babar Azam",
+              "bowler": "Naseem Shah",
+              "non_striker": "Mohammad Rizwan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Babar Azam",
+              "bowler": "Naseem Shah",
+              "non_striker": "Mohammad Rizwan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Babar Azam",
+              "bowler": "Naseem Shah",
+              "non_striker": "Mohammad Rizwan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "batter": "Babar Azam",
+              "bowler": "Naseem Shah",
+              "non_striker": "Mohammad Rizwan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Mohammad Rizwan",
+              "bowler": "Naseem Shah",
+              "non_striker": "Babar Azam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Pakistan XI B",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "batter": "Asif Ali",
+              "bowler": "Shaheen Shah Afridi",
+              "non_striker": "Haider Ali",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "batter": "Haider Ali",
+              "bowler": "Shaheen Shah Afridi",
+              "non_striker": "Asif Ali",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Haider Ali",
+              "bowler": "Shaheen Shah Afridi",
+              "non_striker": "Asif Ali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Asif Ali",
+              "bowler": "Shaheen Shah Afridi",
+              "non_striker": "Haider Ali",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Asif Ali",
+              "bowler": "Shaheen Shah Afridi",
+              "non_striker": "Haider Ali",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "batter": "Asif Ali",
+              "bowler": "Shaheen Shah Afridi",
+              "non_striker": "Haider Ali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
