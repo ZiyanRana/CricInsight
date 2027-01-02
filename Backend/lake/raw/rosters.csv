@@ -1,24 +1,226 @@
 player_id,effective_from,full_name,dob,batting_hand,bowling_style,role_tag,team_name
-syn-n01,2024-01-01,N Player01,,right,,batter,Northland
-syn-n02,2024-01-01,N Player02,,left,,batter,Northland
-syn-n03,2024-01-01,N Player03,,right,,batter,Northland
-syn-n04,2024-01-01,N Player04,,right,,batter,Northland
-syn-n05,2024-01-01,N Player05,,right,,wicketkeeper,Northland
-syn-n06,2024-01-01,N Player06,,left,right-arm fast,all-rounder,Northland
-syn-n07,2024-01-01,N Player07,,right,right-arm off break,all-rounder,Northland
-syn-n08,2024-01-01,N Player08,,right,right-arm fast,bowler,Northland
-syn-n09,2024-01-01,N Player09,,right,right-arm fast,bowler,Northland
-syn-n10,2024-01-01,N Player10,,left,slow left-arm orthodox,bowler,Northland
-syn-n11,2024-01-01,N Player11,,right,left-arm fast,bowler,Northland
-syn-s01,2024-01-01,S Player01,,right,,batter,Southland
-syn-s02,2024-01-01,S Player02,,left,,batter,Southland
-syn-s03,2024-01-01,S Player03,,right,,batter,Southland
-syn-s04,2024-01-01,S Player04,,right,,batter,Southland
-syn-s05,2024-01-01,S Player05,,right,,wicketkeeper,Southland
-syn-s06,2024-01-01,S Player06,,left,right-arm fast,all-rounder,Southland
-syn-s07,2024-01-01,S Player07,,right,right-arm off break,all-rounder,Southland
-syn-s08,2024-01-01,S Player08,,right,right-arm fast,bowler,Southland
-syn-s09,2024-01-01,S Player09,,right,right-arm fast,bowler,Southland
-syn-s10,2024-01-01,S Player10,,left,slow left-arm orthodox,bowler,Southland
-syn-s11,2024-01-01,S Player11,,right,left-arm fast,bowler,Southland
-syn-n06,2026-01-01,N Player06,,left,right-arm fast,batter,Northland
+6ef13460,2021-10-18,Andrew Balbirnie,1990-12-28,RHB,Right-arm medium,Batter,Ireland
+acdc62f5,2022-10-24,Anrich Arno Nortje,1993-11-16,RHB,Right-arm fast,Bowler,South Africa
+06cad4f0,2022-10-20,Aryansh Sharafu,2003-01-14,RHB,Right-arm medium,Allrounder,United Arab Emirates
+72e60730,2021-10-17,Assad Vala,1987-04-10,LHB,Right-arm offbreak,Allrounder,Papua New Guinea
+14f96089,2022-10-22,Adam Zampa,1992-03-31,RHB,Right-arm legbreak,Bowler,Australia
+a2421394,2022-10-25,Ashton Charles Agar,1993-10-14,LHB,Left-arm orthodox,Allrounder,Australia
+e9a870ed,2021-10-19,Adam Christopher Evans,1992-08-18,RHB,Right-arm medium-fast,Bowler,Scotland
+92aeac25,2022-10-26,Alex Daniel Hales,1989-01-03,RHB,Right-arm medium,Batter,England
+b8d490fd,2022-10-22,Aaron James Finch,1986-11-17,RHB,Right-arm medium,Batter,Australia
+4d7f517e,2022-10-19,Akeal Jerome Hosein,1993-04-25,LHB,Slow left-arm orthodox,Bowler,West Indies
+6a26221c,2022-10-24,Aiden Kyle Markram,1994-10-04,RHB,Right-arm offbreak,Allrounder,South Africa
+2e171977,2022-10-23,Axar Rajeshbhai Patel,1994-01-20,LHB,Slow left-arm orthodox,Allrounder,India
+b0946605,2022-10-19,Alzarri Shaheim Joseph,1996-11-20,RHB,Right-arm fast,Bowler,West Indies
+249d60c9,2022-10-26,Adil Usman Rashid,1988-02-17,RHB,Right-arm legbreak,Bowler,England
+d2d15439,2022-10-18,Aayan Afzal Khan,2004-08-15,LHB,Slow left-arm orthodox,Allrounder,United Arab Emirates
+37138918,2021-10-17,Afif Hossain Dhrubo,1999-09-22,LHB,Right-arm offbreak,Allrounder,Bangladesh
+79b4839e,2022-10-20,Ahmed Raza,1989-01-01,RHB,Right-arm offbreak,Allrounder,United Arab Emirates
+b3b39bed,2021-10-17,Aqib Ilyas Suleman,1993-09-05,RHB,Right-arm offbreak,Allrounder,Oman
+244048f6,2022-10-23,Arshdeep Singh,1999-02-05,LHB,Left-arm medium-fast,Bowler,India
+099135ad,2022-10-18,Aryan Lakra,2004-09-19,LHB,Slow left-arm orthodox,Allrounder,United Arab Emirates
+0a4736eb,2022-10-23,Asif Ali,1991-10-01,RHB,Right-arm medium,Batter,Pakistan
+44d6a8b8,2021-10-17,Ayan Khan,2002-08-28,LHB,Slow left-arm orthodox,Allrounder,Oman
+dabbd0ae,2022-10-20,Binura Fernando,1995-07-10,LHB,Left-arm medium-fast,Bowler,Sri Lanka
+2e81a32d,2022-10-23,Bhuvneshwar Kumar Singh,1990-02-05,RHB,Right-arm medium-fast,Bowler,India
+449f4e3c,2022-10-19,Blessing Muzarabani,1996-10-02,RHB,Right-arm fast,Bowler,Zimbabwe
+c26cd57a,2022-10-18,Ben Shikongo,1997-10-06,RHB,Right-arm fast-medium,Bowler,Namibia
+1a448be0,2021-10-18,Ben White,1998-10-20,RHB,Right-arm legbreak,Bowler,Ireland
+7fca84b7,2022-10-21,Brandon Alexander King,1995-11-16,RHB,Right-arm medium,Batter,West Indies
+e087956b,2022-10-26,Benjamin Andrew Stokes,1991-06-04,LHB,Right-arm fast-medium,Allrounder,England
+0dbe27b8,2021-10-18,Brandon David Glover,1997-06-06,RHB,Right-arm fast-medium,Bowler,Netherlands
+fc4375ef,2021-10-18,Bas de Leede,1999-11-15,RHB,Right-arm medium-fast,Allrounder,Netherlands
+3766056b,2022-10-19,Barry John McCarthy,1992-09-13,RHB,Right-arm medium-fast,Bowler,Ireland
+5d1e7582,2022-10-18,Balapuwaduge Kusal Gimhan Mendis,1995-02-02,RHB,Right-arm legbreak,Wicketkeeper Batter,Sri Lanka
+e85d03d6,2021-10-18,Bernard Martinus Scholtz,1990-06-03,LHB,Slow left-arm orthodox,Bowler,Namibia
+634a7b21,2021-10-18,Benito Neil Cooper,1988-02-10,LHB,Right-arm medium,Batter,Netherlands
+3f61a062,2021-10-17,Bradley Thomas James Wheal,1996-08-28,RHB,Right-arm fast-medium,Bowler,Scotland
+8a75e999,2022-10-23,Babar Azam,1994-10-15,RHB,Right-arm offbreak,Batter,Pakistan
+adbf0400,2022-10-18,Basil Hameed,1991-07-15,RHB,Right-arm offbreak,Allrounder,United Arab Emirates
+dcdb87f2,2021-10-17,Bilal Khan,1989-10-10,LHB,Left-arm medium-fast,Bowler,Oman
+478a63e7,2021-10-18,Curtis Campher,1999-04-20,RHB,Right-arm medium-fast,Allrounder,Ireland
+fb3e0d39,2021-10-18,Chamika Karunaratne,1996-05-29,RHB,Right-arm medium-fast,Allrounder,Sri Lanka
+9920dd86,2021-10-19,Charles Amini Soper,1992-01-01,RHB,Right-arm medium,Allrounder,Papua New Guinea
+bd0a4a7d,2021-10-20,Craig Alexander Young,1990-04-04,RHB,Right-arm medium-fast,Bowler,Ireland
+4751caa3,2021-10-18,Chandrasekara Brahmange Ramesh Lakshan Kumara,1997-02-15,RHB,Right-arm fast,Bowler,Sri Lanka
+e16e7347,2021-10-18,Craig George Williams,1988-09-17,RHB,Right-arm medium,Batter,Namibia
+4d84ad05,2021-10-17,Charles Juma Amini,1992-03-14,RHB,Right-arm legbreak,Allrounder,Papua New Guinea
+e734d090,2021-10-18,Colin Niel Ackermann,1991-04-04,RHB,Right-arm offbreak,Allrounder,Netherlands
+f42064d5,2021-10-17,Christopher Nicholas Greaves,1990-08-12,RHB,Right-arm legbreak,Allrounder,Scotland
+e5309baa,2022-10-18,Chirag Puri Rizwan,1993-06-25,RHB,Right-arm medium,Batter,United Arab Emirates
+c96311d4,2022-10-21,Craig Richard Ervine,1985-08-19,LHB,Right-arm offbreak,Batter,Zimbabwe
+4c5d73db,2022-10-26,Christopher Roger Woakes,1989-03-02,RHB,Right-arm fast-medium,Allrounder,England
+9c376401,2021-10-17,Calum Scott MacLeod,1988-11-15,RHB,Right-arm medium,Batter,Scotland
+6176f240,2022-10-18,Chirag Suri,1995-02-18,RHB,Right-arm medium,Batter,United Arab Emirates
+053f3ce3,2021-10-17,Damien Ravu,1992-05-20,RHB,Right-arm medium-fast,Bowler,Papua New Guinea
+aa8d28ae,2021-10-18,David Wiese,1985-05-18,RHB,Right-arm medium-fast,Allrounder,Namibia
+48301a4b,2022-10-18,Divan la Cock,2002-07-14,RHB,Right-arm medium,Batter,Namibia
+d67d5f00,2022-10-24,David Andrew Miller,1989-06-10,LHB,Right-arm offbreak,Batter,South Africa
+dcce6f09,2022-10-22,David Andrew Warner,1986-10-27,LHB,Right-arm legbreak,Batter,Australia
+ad9c32a2,2022-10-26,Dawid Johannes Malan,1987-09-03,LHB,Right-arm legbreak,Batter,England
+7d608e12,2022-10-18,Dhananjaya Maduranga de Silva,1991-09-06,RHB,Right-arm offbreak,Allrounder,Sri Lanka
+df5a6881,2022-10-22,Devon Philip Conway,1991-07-08,LHB,Right-arm medium,Wicketkeeper Batter,New Zealand
+0ebfb1ad,2022-10-19,Evin Earl Lewis,1991-12-27,LHB,Right-arm offbreak,Batter,West Indies
+e3fe4b49,2022-10-26,Fionn Hand,1998-11-10,RHB,Right-arm medium-fast,Bowler,Ireland
+bf74b130,2022-10-22,Finnley Hugh Allen,1999-04-22,RHB,Right-arm medium,Batter,New Zealand
+c042b412,2021-10-18,Fred Klaassen,1993-07-01,LHB,Left-arm medium-fast,Bowler,Netherlands
+5d68fe4f,2022-10-20,Fahad Nawaz,1997-02-01,RHB,Right-arm offbreak,Allrounder,United Arab Emirates
+bd9fbd51,2021-10-19,Fayyaz Butt,1993-03-01,RHB,Right-arm medium-fast,Bowler,Oman
+9a46c4e5,2022-10-22,Glenn Dominic Phillips,1996-12-06,RHB,Right-arm offbreak,Wicketkeeper Batter,New Zealand
+99cddc5e,2022-10-19,George Henry Dockrell,1992-07-22,LHB,Slow left-arm orthodox,Allrounder,Ireland
+33b3d2df,2021-10-18,Gareth James Delany,1997-04-28,RHB,Right-arm legbreak,Allrounder,Ireland
+b681e71e,2022-10-22,Glenn James Maxwell,1988-10-14,RHB,Right-arm offbreak,Allrounder,Australia
+4ae1755b,2022-10-26,Harry Cherrington Brook,1999-02-22,RHB,Right-arm medium,Batter,England
+ff014c34,2021-10-17,George Munsey,1993-02-21,LHB,Right-arm medium,Batter,Scotland
+dbe50b21,2022-10-23,Hardik Himanshu Pandya,1993-10-11,RHB,Right-arm medium-fast,Allrounder,India
+915264c2,2021-10-18,Helao Naua Ya France,1998-01-01,RHB,Right-arm medium,Bowler,Namibia
+59ea70a4,2021-10-18,Harry Tom Tector,1999-09-06,RHB,Right-arm offbreak,Batter,Ireland
+c13e34f4,2022-10-23,Haider Ali,2000-10-02,RHB,Right-arm legbreak,Batter,Pakistan
+24bb1c2f,2022-10-23,Haris Rauf,1993-11-07,RHB,Right-arm fast,Bowler,Pakistan
+80ad39ac,2022-10-24,Hasan Mahmud,1999-10-12,RHB,Right-arm fast-medium,Bowler,Bangladesh
+641ac5ff,2022-10-22,Inderbir Singh Sodhi,1992-11-13,RHB,Right-arm legbreak,Bowler,New Zealand
+29e253dd,2022-10-23,Iftikhar Ahmed,1990-09-03,RHB,Right-arm offbreak,Allrounder,Pakistan
+09a9d073,2022-10-19,Johnson Charles,1989-01-14,RHB,Right-arm medium,Wicketkeeper Batter,West Indies
+9061a703,2021-10-18,Joshua Brian Little,1999-11-01,LHB,Left-arm fast,Bowler,Ireland
+99b75528,2022-10-26,Joseph Charles Buttler,1990-09-08,RHB,Right-arm medium,Wicketkeeper Batter,England
+9219eff0,2022-10-22,James Douglas Sheahan Neesham,1990-09-17,LHB,Right-arm medium-fast,Allrounder,New Zealand
+d3868bd0,2021-10-17,John Harvey Davey,1990-06-14,RHB,Right-arm medium-fast,Bowler,Scotland
+bb134e5c,2021-10-18,Johannes Jonathan Smit,1995-07-19,LHB,Left-arm medium-fast,Allrounder,Namibia
+3c87f0c3,2021-10-18,Jan Nicolaas Frylinck,1994-08-11,LHB,Left-arm medium-fast,Allrounder,Namibia
+f468293b,2021-10-18,Jan Nicolaas Loftie-Eaton,1996-01-15,LHB,Left-arm orthodox,Allrounder,Namibia
+0f721006,2022-10-19,Jason Omar Holder,1991-11-05,RHB,Right-arm fast-medium,Allrounder,West Indies
+03806cf8,2022-10-22,Josh Reginald Hazlewood,1991-01-08,RHB,Right-arm fast,Bowler,Australia
+b80dd12c,2021-10-17,Jatinder Singh,1989-03-05,RHB,Right-arm offbreak,Batter,Oman
+84dc72db,2022-10-18,Junaid Siddique,1989-04-24,RHB,Right-arm medium-fast,Bowler,United Arab Emirates
+365229a8,2021-10-17,Kiplin Doriga,1995-05-15,RHB,Right-arm medium,Wicketkeeper Batter,Papua New Guinea
+e62dd25d,2022-10-24,Kagiso Rabada,1995-05-25,RHB,Right-arm fast,Bowler,South Africa
+0b60eb09,2022-10-24,Keshav Athmanand Maharaj,1990-02-07,LHB,Slow left-arm orthodox,Bowler,South Africa
+c03f1114,2022-10-23,Krishnakumar Dinesh Karthik,1985-06-01,RHB,Right-arm offbreak,Wicketkeeper Batter,India
+c4e73ff1,2021-10-17,Kashyap Harishbhai Prajapati,1996-05-11,RHB,Right-arm offbreak,Batter,Oman
+732c038e,2022-10-18,Kariyawasam Indipal Chamika Asalanka,1997-06-29,LHB,Right-arm offbreak,Allrounder,Sri Lanka
+85d8110a,2021-10-17,Kyle James Coetzer,1984-04-14,RHB,Right-arm medium,Batter,Scotland
+243431b5,2021-10-18,Kevin Joseph O'Brien,1984-03-04,RHB,Right-arm medium-fast,Allrounder,Ireland
+b17e2f24,2022-10-23,Kannur Lokesh Rahul,1992-04-18,RHB,Right-arm medium,Wicketkeeper Batter,India
+585dda5d,2022-10-23,Kamil Mishara?,2001-09-01,RHB,Right-arm offbreak,Batter,Sri Lanka
+b91f2a31,2022-10-18,Karthik Palaniapan Meiyappan,2000-10-08,RHB,Right-arm legbreak,Bowler,United Arab Emirates
+73c18486,2022-10-19,Kyle Rico Mayers,1992-09-08,LHB,Right-arm medium-fast,Allrounder,West Indies
+d027ba9f,2022-10-22,Kane Stuart Williamson,1990-08-08,RHB,Right-arm offbreak,Batter,New Zealand
+270bf7e2,2021-10-17,Kumul Vagi Morea,1994-09-06,LHB,Left-arm medium-fast,Bowler,Papua New Guinea
+72253b87,2021-10-17,Kaleemullah,1994-01-04,RHB,Right-arm medium-fast,Bowler,Oman
+24fcd95d,2022-10-18,Kashif Daud,1989-10-20,RHB,Right-arm medium-fast,Bowler,United Arab Emirates
+934b36a6,2021-10-17,Khawar Ali,1985-09-03,RHB,Right-arm legbreak,Allrounder,Oman
+f834dcfc,2022-10-24,Lungi Samson Ngidi,1996-03-29,RHB,Right-arm fast,Bowler,South Africa
+6b4593ee,2021-10-17,Lega Siaka,1991-02-20,RHB,Right-arm offbreak,Batter,Papua New Guinea
+3979b5e0,2022-10-19,Lorcan John Tucker,1996-09-10,RHB,Right-arm medium,Wicketkeeper Batter,Ireland
+8dd02a98,2021-10-18,Lokuge Dinesh Chandimal,1989-11-18,RHB,Right-arm offbreak,Wicketkeeper Batter,Sri Lanka
+2f9d0389,2022-10-22,Lockie Hudson Ferguson,1991-06-13,RHB,Right-arm fast,Bowler,New Zealand
+b8704508,2022-10-19,Luke Mujuru Jongwe,1995-05-26,RHB,Right-arm medium-fast,Allrounder,Zimbabwe
+50c6bc2b,2022-10-26,Liam Stephen Livingstone,1993-11-04,RHB,Right-arm legbreak,Allrounder,England
+782fb776,2021-10-18,Logan Verjus van Beek,1990-09-07,RHB,Right-arm medium-fast,Allrounder,Netherlands
+0404d43c,2021-10-17,Liton Kumar Das,1994-10-13,RHB,Right-arm offbreak,Wicketkeeper Batter,Bangladesh
+6766ca00,2022-10-19,Milton Shumba,2000-03-13,LHB,Right-arm offbreak,Batter,Zimbabwe
+f24c6701,2021-10-18,Morawakage Maheesh Theekshana,2000-08-01,RHB,Right-arm offbreak,Bowler,Sri Lanka
+7eb36269,2021-10-20,Michael van Lingen,1997-08-06,LHB,Right-arm medium,Batter,Namibia
+05f96194,2022-10-19,Michael Alexander Jones,1998-03-28,RHB,Right-arm medium,Batter,Scotland
+28131839,2021-10-17,Michael Alexander Leask,1990-11-29,RHB,Right-arm offbreak,Allrounder,Scotland
+3fb19989,2022-10-22,Mitchell Aaron Starc,1990-01-30,LHB,Left-arm fast,Bowler,Australia
+8d92a2c3,2022-10-26,Mark Andrew Wood,1990-06-11,RHB,Right-arm fast,Bowler,England
+3ff033bb,2021-10-18,Dasun Shanaka,1991-09-09,RHB,Right-arm medium,Allrounder,Sri Lanka
+f21043a5,2021-10-18,Mathurage Don Kusal Janith Perera,1990-08-17,LHB,Right-arm medium,Wicketkeeper Batter,Sri Lanka
+95a5e066,2021-10-18,Gerhard Erasmus,1995-04-11,RHB,Right-arm offbreak,Allrounder,Namibia
+8b261d84,2021-10-17,Matthew Henry Cross,1992-10-15,RHB,Right-arm medium,Wicketkeeper Batter,Scotland
+e4a0deae,2022-10-22,Mitchell Josef Santner,1992-02-05,LHB,Slow left-arm orthodox,Allrounder,New Zealand
+bb351c23,2022-10-26,Moeen Munir Ali,1987-06-18,LHB,Right-arm offbreak,Allrounder,England
+b699df47,2021-10-18,Maxwell Patrick O'Dowd,1994-03-04,RHB,Right-arm offbreak,Batter,Netherlands
+d9273ee7,2022-10-22,Marcus Peter Stoinis,1989-08-16,RHB,Right-arm medium,Allrounder,Australia
+fc55ec67,2021-10-18,Mark Richard Adair,1996-03-27,RHB,Right-arm fast-medium,Allrounder,Ireland
+3d8feaf8,2022-10-22,Mitchell Ross Marsh,1991-10-20,RHB,Right-arm medium-fast,Allrounder,Australia
+1252f71a,2021-10-17,Mark Robert James Watt,1996-07-29,LHB,Slow left-arm orthodox,Bowler,Scotland
+7fa12533,2022-10-22,Mark Sinclair Chapman,1994-06-27,LHB,Slow left-arm orthodox,Allrounder,New Zealand
+afa7e784,2022-10-22,Matthew Scott Wade,1987-12-26,LHB,Right-arm medium,Wicketkeeper Batter,Australia
+9dad0f2e,2021-10-17,Mahedi Hasan,1994-12-12,RHB,Right-arm offbreak,Allrounder,Bangladesh
+bf1d7d3e,2021-10-17,Mohammad Mahmudullah Riyad,1986-02-04,RHB,Right-arm offbreak,Allrounder,Bangladesh
+c58b0108,2022-10-27,Mehedi Hasan Miraz,1997-10-25,RHB,Right-arm offbreak,Allrounder,Bangladesh
+c5d7b244,2021-10-17,Mohammad Nadeem,1994-09-22,RHB,Right-arm medium,Allrounder,Oman
+7923a51d,2021-10-19,Mohammad Naim Sheikh,1999-08-22,LHB,Right-arm medium,Batter,Bangladesh
+3086f7a4,2022-10-23,Mohammad Nawaz,1994-03-21,LHB,Slow left-arm orthodox,Allrounder,Pakistan
+2f26ac1a,2022-10-23,Mohammad Rizwan,1992-06-01,RHB,Right-arm offbreak,Wicketkeeper Batter,Pakistan
+b3a28446,2021-10-17,Mohammad Saifuddin,1996-11-01,LHB,Right-arm medium-fast,Allrounder,Bangladesh
+8cf9814c,2022-10-23,Mohammed Shami Ahmed,1990-09-03,RHB,Right-arm fast,Bowler,India
+8919756f,2022-10-24,Mosaddek Hossain Saikat,1995-12-10,RHB,Right-arm offbreak,Allrounder,Bangladesh
+a94e08ea,2021-10-17,Mushfiqur Rahim,1987-05-09,RHB,Right-arm offbreak,Wicketkeeper Batter,Bangladesh
+0a8fce53,2021-10-17,Mustafizur Rahman,1995-09-06,LHB,Left-arm medium-fast,Bowler,Bangladesh
+87a92b6b,2021-10-17,Nosaina Pokana,1995-01-01,RHB,Right-arm medium-fast,Bowler,Papua New Guinea
+3241e3fd,2022-10-19,Nicholas Pooran,1995-10-02,LHB,Right-arm offbreak,Wicketkeeper Batter,West Indies
+a36915ce,2021-10-17,Norman Vanua,1993-03-11,RHB,Right-arm medium-fast,Allrounder,Papua New Guinea
+43f4087c,2021-10-18,Neil Andrew Rock,2000-04-15,LHB,Right-arm medium,Wicketkeeper Batter,Ireland
+c63671e9,2021-10-17,Naseem Khushi,1994-01-03,RHB,Right-arm medium,Wicketkeeper Batter,Oman
+9c9af282,2022-10-23,Naseem Abbas Shah,2003-02-15,RHB,Right-arm fast,Bowler,Pakistan
+1274d7ab,2022-10-24,Nazmul Hossain Shanto,1998-08-25,LHB,Right-arm offbreak,Batter,Bangladesh
+d365d463,2021-10-17,Quazi Nurul Hasan Sohan,1993-11-21,RHB,Right-arm medium,Wicketkeeper Batter,Bangladesh
+529eb9e0,2022-10-19,Obed Christopher McCoy,1996-01-04,LHB,Left-arm medium-fast,Bowler,West Indies
+23cca426,2022-10-19,Odean Fabian Smith,1996-11-01,RHB,Right-arm fast-medium,Allrounder,West Indies
+8ee36b18,2021-10-18,Pathum Nissanka Silva,1998-05-18,RHB,Right-arm offbreak,Batter,Sri Lanka
+4557dc54,2022-10-18,Paul Adriaan van Meekeren,1993-01-15,RHB,Right-arm fast,Bowler,Netherlands
+6c882e9a,2021-10-18,Pramod Bhanuka Bandara Rajapaksa,1991-10-24,LHB,Right-arm medium,Batter,Sri Lanka
+ded9240e,2022-10-22,Patrick James Cummins,1993-05-08,RHB,Right-arm fast,Bowler,Australia
+3ee0050f,2022-10-18,Pramod Madushan Liyanagamage,1996-05-25,RHB,Right-arm medium-fast,Bowler,Sri Lanka
+abbdca1a,2021-10-18,Pieter Marinus Seelaar,1987-05-05,LHB,Slow left-arm orthodox,Allrounder,Netherlands
+cf494ffe,2021-10-18,Paul Robert Stirling,1990-09-03,RHB,Right-arm offbreak,Allrounder,Ireland
+327b58d3,2021-10-18,Pathira Vasan Dushmantha Chameera,1992-01-11,RHB,Right-arm fast,Bowler,Sri Lanka
+a97c8ec2,2021-10-18,Pinnaduwage Wanindu Hasaranga de Silva,1997-07-29,RHB,Right-arm legbreak,Allrounder,Sri Lanka
+372455c4,2022-10-24,Quinton de Kock,1992-12-17,LHB,Right-arm offbreak,Wicketkeeper Batter,South Africa
+495d42a5,2022-10-23,Ravichandran Ashwin,1986-09-17,RHB,Right-arm offbreak,Allrounder,India
+6e3f5a5c,2022-10-19,Richard Ngarava,1998-12-28,LHB,Left-arm medium-fast,Bowler,Zimbabwe
+650d5e49,2022-10-19,Rovman Powell,1993-07-23,RHB,Right-arm medium,Allrounder,West Indies
+ff6a7ab5,2021-10-18,Ruben Clinton Trumpelmann,1998-02-01,LHB,Left-arm fast,Bowler,Namibia
+e21bc7f3,2021-10-17,Richie George Berrington,1987-04-03,RHB,Right-arm medium,Allrounder,Scotland
+05c2ca46,2021-10-18,Roelof Erasmus van der Merwe,1984-02-16,LHB,Slow left-arm orthodox,Allrounder,Netherlands
+740742ef,2022-10-23,Rohit Gurunath Sharma,1987-04-30,RHB,Right-arm offbreak,Batter,India
+4ec07775,2021-10-18,Ryan Neil ten Doeschate,1980-06-30,RHB,Right-arm medium,Allrounder,Netherlands
+b08252b8,2022-10-19,Ryan Ponsonby Burl,1994-08-15,LHB,Right-arm legbreak,Allrounder,Zimbabwe
+cad00a4d,2022-10-24,Rilee Roscoe Rossouw,1989-10-09,LHB,Right-arm offbreak,Batter,South Africa
+2f0d7e4a,2022-10-19,Regis Wiriranai Chakabva,1987-09-20,RHB,Right-arm medium,Wicketkeeper Batter,Zimbabwe
+9a95bebb,2021-10-17,Sese John Bau,1996-08-17,RHB,Right-arm offbreak,Batter,Papua New Guinea
+b59db04f,2021-10-18,Scott Andrew Edwards,1996-08-23,RHB,Right-arm medium,Wicketkeeper Batter,Netherlands
+271f83cd,2022-10-23,Suryakumar Ashok Yadav,1990-09-14,RHB,Right-arm medium,Batter,India
+afe57f7a,2022-10-19,Sean Colin Williams,1986-09-26,LHB,Slow left-arm orthodox,Allrounder,Zimbabwe
+e8511411,2021-10-18,Stephen J Baard,1991-05-18,LHB,Right-arm medium,Batter,Namibia
+18261c22,2021-10-20,Stephanus Jacobus Myburgh,1984-02-28,LHB,Right-arm medium,Batter,Netherlands
+a64e3b89,2021-10-17,Semo Kamea Atai,1994-01-01,RHB,Right-arm medium,Batter,Papua New Guinea
+e94915e6,2022-10-26,Samuel Matthew Curran,1998-06-03,LHB,Left-arm medium-fast,Allrounder,England
+f43dd8c2,2021-10-17,Safyaan Mohammed Sharif,1991-05-24,RHB,Right-arm medium-fast,Bowler,Scotland
+977b841a,2022-10-19,Shamarh Brooks,1988-10-01,RHB,Right-arm offbreak,Batter,West Indies
+4e1c9f6e,2021-10-17,Sandeep Goud,1993-01-01,RHB,Right-arm medium,Allrounder,Oman
+9de62878,2022-10-23,Shadab Khan,1998-10-04,RHB,Right-arm legbreak,Allrounder,Pakistan
+45a7e761,2022-10-23,Shaheen Shah Afridi,2000-04-06,LHB,Left-arm fast,Bowler,Pakistan
+7dc35884,2021-10-17,Shakib Al Hasan,1987-03-24,LHB,Slow left-arm orthodox,Allrounder,Bangladesh
+6843a783,2022-10-23,Shan Masood,1989-10-14,LHB,Right-arm medium,Batter,Pakistan
+7595b47f,2022-10-24,Shariz Ahmad,2003-04-08,RHB,Right-arm legbreak,Bowler,Netherlands
+26d041c4,2022-10-19,Sikandar Raza Butt,1986-04-24,RHB,Right-arm offbreak,Allrounder,Zimbabwe
+c9945bdf,2021-10-18,Simranjit Singh,1987-02-04,RHB,Right-arm offbreak,Allrounder,Ireland
+4d9f9686,2021-10-17,Soumya Sarkar,1993-02-25,LHB,Right-arm medium,Allrounder,Bangladesh
+9ffd1ac1,2022-10-24,Temba Bavuma,1990-05-17,RHB,Right-arm medium,Batter,South Africa
+fbcfa528,2022-10-19,Tadiwanashe Munyonga,1995-08-06,RHB,Right-arm offbreak,Allrounder,Zimbabwe
+a03bba42,2022-10-27,Tabraiz Shamsi,1990-02-18,LHB,Left-arm wrist-spin,Bowler,South Africa
+85b3fab2,2022-10-24,Tristan Stubbs,2000-08-14,RHB,Right-arm offbreak,Wicketkeeper Batter,South Africa
+d99cc23a,2021-10-20,Timothy Bernard Gerard van der Gugten,1991-02-05,RHB,Right-arm medium-fast,Bowler,Netherlands
+a818c1be,2022-10-22,Trent Alexander Boult,1989-07-22,LHB,Left-arm fast-medium,Bowler,New Zealand
+13c35c9e,2022-10-22,Timothy Grant Southee,1988-12-11,RHB,Right-arm fast-medium,Bowler,New Zealand
+f1f99156,2022-10-22,Timothy Hays David,1996-03-16,RHB,Right-arm offbreak,Batter,Australia
+8ce2080b,2022-10-18,Thomas Jack George Pringle,2002-11-26,LHB,Slow left-arm orthodox,Allrounder,Netherlands
+5bbabe59,2022-10-19,Tendai Larry Chatara,1991-03-28,RHB,Right-arm medium-fast,Bowler,Zimbabwe
+2318ba22,2022-10-18,Thomas Lloyd William Cooper,1986-11-26,RHB,Right-arm offbreak,Batter,Netherlands
+a82eb3fb,2021-10-17,Tony Pala Ura,1989-04-22,RHB,Right-arm medium,Batter,Papua New Guinea
+ef18b66e,2021-10-17,Taskin Ahmed Tazim,1995-04-03,LHB,Right-arm fast,Bowler,Bangladesh
+cddafe26,2022-10-18,Vriitya Aravind,2002-06-30,RHB,Right-arm offbreak,Wicketkeeper Batter,United Arab Emirates
+ba607b88,2022-10-23,Virat Kohli,1988-11-05,RHB,Right-arm medium,Batter,India
+2a9eee66,2022-10-18,Vikramjit Singh,2003-01-09,LHB,Right-arm medium,Batter,Netherlands
+a879b92c,2022-10-19,Wesley Nyasha Madhevere,2000-09-04,RHB,Right-arm offbreak,Allrounder,Zimbabwe
+3a60e0b5,2022-10-24,Wayne Dillon Parnell,1989-07-30,LHB,Left-arm medium-fast,Allrounder,South Africa
+9550470d,2021-10-18,Wathuwage Isuru Udana Fernando,1988-02-17,LHB,Left-arm medium-fast,Allrounder,Sri Lanka
+6f02fe2a,2022-10-18,Muhammad Waseem,1994-08-18,RHB,Right-arm medium,Batter,United Arab Emirates
+5791b840,2022-10-24,Yasir Ali Chowdhury,1996-06-06,RHB,Right-arm offbreak,Batter,Bangladesh
+8716233e,2021-10-18,Zane Edward Green,1996-11-13,LHB,Right-arm medium,Wicketkeeper Batter,Namibia
+f0e293b0,2022-10-18,Zahoor Khan,1989-08-29,RHB,Right-arm medium-fast,Bowler,United Arab Emirates
+34464143,2021-10-17,Zeeshan Maqsood,1987-10-24,LHB,Slow left-arm orthodox,Allrounder,Oman

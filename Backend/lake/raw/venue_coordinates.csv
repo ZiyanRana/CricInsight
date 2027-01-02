@@ -1,2 +1,8 @@
 venue_id,venue_name,city,country,lat,lon,hemisphere,aliases
-syn-oval,Synthetic Oval,Sialkot,Northland,32.4945,74.5229,N,Synthetic Oval Ground
+VEN001,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),Al Amarat,Oman,23.4878,58.4931,Northern,Al Amerat Cricket Ground; Oman Cricket Academy Ground; Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1)
+VEN002,Bellerive Oval,Hobart,Australia,-42.877222,147.373611,Southern,Bellerive Oval; Blundstone Arena; Ninja Stadium
+VEN003,GMHBA Stadium,Geelong,Australia,-38.15805,144.35458,Southern,GMHBA Stadium; Kardinia Park; Simonds Stadium; Skilled Stadium; Shell Stadium
+VEN004,Melbourne Cricket Ground,Melbourne,Australia,-37.819982,144.983454,Southern,Melbourne Cricket Ground; MCG; The MCG
+VEN005,Perth Stadium,Perth,Australia,-31.951111,115.889028,Southern,Perth Stadium; Optus Stadium
+VEN006,Sheikh Zayed Stadium,Abu Dhabi,United Arab Emirates,24.396389,54.540556,Northern,Sheikh Zayed Stadium; Sheikh Zayed Cricket Stadium; Zayed Cricket Stadium
+VEN007,Sydney Cricket Ground,Sydney,Australia,-33.891667,151.224722,Southern,Sydney Cricket Ground; SCG
